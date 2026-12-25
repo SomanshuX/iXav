@@ -4,7 +4,7 @@ All Rights Reserved.
 This software, source code, website (https://ixav.netlify.app), logo, and all
 associated original files, assets, and content—including both the public
 repository at https://github.com/SomanshuX/iXav and all closed-source
-directories such as /movies/—are proprietary and protected under copyright law.
+directories-are proprietary and protected under copyright law.
 
 No permission is granted to copy, modify, merge, publish, distribute,
 sublicense, mirror, sell, or reuse any part of this work, in whole or in part,
